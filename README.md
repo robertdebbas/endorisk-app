@@ -2,6 +2,8 @@
 
 A prototype web app that estimates the fracture risk of an endodontic (root canal) instrument from a description of the file and the case, using a model fitted on published studies.
 
+Built in collaboration with Antoine Hamati, dental student at Université Saint-Joseph (USJ), Beirut.
+
 ## What it does
 
 The user describes the instrument and the clinical setting: kinematics (rotary or reciprocating), NiTi alloy (conventional, M-Wire, heat-treated), operator (endodontist, graduate student, undergraduate student, general practitioner), reuse policy (single tooth, up to four teeth, more than four) and tooth group. The app returns an estimated fracture rate with an uncertainty interval and compares it with the pooled rate observed in the literature. The interface is in French.
